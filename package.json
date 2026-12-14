@@ -1,0 +1,6 @@
+{
+  "name": "portomania-aberturas",
+  "private": true,
+  "scripts": { "build": "esbuild src/scene.src.js --bundle --minify --format=iife --outfile=scene.js" },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "^0.180.0" }
+}

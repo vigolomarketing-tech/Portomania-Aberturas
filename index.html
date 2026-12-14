@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portones, rejas y puertas en Villa Madero | Portomanía</title>
+<meta name="claude:search" content="Demo de sitio web de Portomanía Aberturas, comercio de portones, rejas, puertas y ventanas. Una casa en 3D recorre sus aberturas al hacer scroll: se levanta el portón, se abre la puerta y la reja. Catálogo con precios, formulario de presupuesto por WhatsApp y panel para editar. Estilo oscuro, futurista y minimalista, todo en ángulos rectos.">
+<meta name="description" content="Portones, rejas, ventanas y puertas a precio de fábrica en Villa Madero. Envíos a CABA y GBA. Pedí tu presupuesto por WhatsApp.">
+<meta name="theme-color" content="#07070b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portomanía Aberturas | Portones, rejas y puertas">
+<meta property="og:description" content="Precios directos de fábrica. Envíos a CABA y GBA.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="img/favicon.png" sizes="48x48">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json" id="ld"></script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#inicio" aria-label="Portomanía Aberturas, inicio"><img src="img/logo.webp" width="46" height="46" alt="Logo Portomanía Aberturas"></a>
+  <div class="nav-r">
+    <a class="ico" id="navIg" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18"/><rect x="8" y="8" width="8" height="8"/><rect x="16.500" y="6.500" width="1.200" height="1.200" fill="currentColor" stroke="none"/></svg></a>
+    <a class="pill" id="navWa" href="#" target="_blank" rel="noopener">WhatsApp <i>↗</i></a>
+  </div>
+</header>
+
+<main>
+<section id="story">
+  <div class="pin" id="inicio">
+    <div class="poster"></div>
+    <canvas id="gl" aria-label="Casa en 3D con portón, puerta, ventana y reja"></canvas>
+    <div class="shade"></div>
+    <h1 class="sr">Portomanía Aberturas: portones, rejas, puertas y ventanas en Villa Madero</h1>
+    <div class="intro" id="intro"><img src="img/logo.webp" width="132" height="132" alt=""><p id="lema"></p></div>
+    <div class="cue" id="cue"><span>Deslizá</span><i></i></div>
+    <div class="hud"><b id="hudNum"></b><h2 id="hudWord"></h2></div>
+    <div class="bar"><i id="hudBar"></i></div>
+  </div>
+</section>
+
+<section class="cat" id="catalogo">
+  <p class="eyebrow"><b>01</b> Catálogo</p>
+  <div class="rail" id="rail"></div>
+</section>
+
+<div class="marq" aria-hidden="true"><div><span>Portomanía — Portones — Rejas — Puertas — Ventanas — </span><span>Portomanía — Portones — Rejas — Puertas — Ventanas — </span></div></div>
+
+<section class="info" id="contacto">
+  <div class="col-a">
+    <p class="eyebrow dark"><b>02</b> Presupuesto</p>
+    <form id="quoteForm" autocomplete="off">
+      <div class="seg" role="radiogroup" aria-label="Qué necesitás">
+        <label><input type="radio" name="tipo" value="Portón" checked><span>Portón</span></label>
+        <label><input type="radio" name="tipo" value="Puerta"><span>Puerta</span></label>
+        <label><input type="radio" name="tipo" value="Reja"><span>Reja</span></label>
+        <label><input type="radio" name="tipo" value="Ventana"><span>Ventana</span></label>
+      </div>
+      <div class="two">
+        <label>Ancho (cm)<input name="ancho" inputmode="numeric" placeholder="120"></label>
+        <label>Alto (cm)<input name="alto" inputmode="numeric" placeholder="200"></label>
+      </div>
+      <label>Tu zona<input name="zona" placeholder="Ej: Lanús, Ramos Mejía"></label>
+      <button class="btn" type="submit">Enviar por WhatsApp <i>↗</i></button>
+      <p class="small">¿Tenés una foto? Mandala por WhatsApp.</p>
+    </form>
+  </div>
+  <div class="col-b">
+    <p class="eyebrow dark"><b>03</b> Dónde estamos</p>
+    <div class="shop"><img src="img/frente.webp" alt="Frente del local de Portomanía Aberturas en Av. San Martín 2322" width="1000" height="489" loading="lazy"></div>
+    <ul class="perks" aria-label="Ubicación">
+      <li><b>01</b>Colectivos en la puerta</li>
+      <li><b>02</b>Cerca de Ricchieri y Gral. Paz</li>
+      <li><b>03</b>A 1 cuadra de la colectora</li>
+    </ul>
+    <div class="map"><iframe title="Mapa de Portomanía Aberturas" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div class="hours">
+      <p class="open" id="openNow"></p>
+      <p class="addr">Av. San Martín 2322, Villa Madero</p>
+      <p class="addr">Lun a Vie 9 a 17 h · Sáb 11 a 14 h</p>
+      <a class="btn line" id="mapsLink" href="#" target="_blank" rel="noopener">Cómo llegar <i>↗</i></a>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <img src="img/logo.webp" width="160" height="160" alt="Portomanía Aberturas" loading="lazy">
+  <div class="end-btns">
+    <a class="big" id="endWa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18"/><path d="M8 8h3l1 3-1.500 1a6 6 0 0 0 3 3L15 13.500l3 1v3h-2A8 8 0 0 1 8 10z" fill="currentColor" stroke="none"/></svg></a>
+    <a class="big" id="endIg" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18"/><rect x="8" y="8" width="8" height="8"/></svg></a>
+    <a class="big" id="endTt" href="#" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18"/><path d="M13 7v7h-3v2h3v-2M13 7h3" /></svg></a>
+  </div>
+  <p class="credit">© <span id="year"></span> · Web hecha por <a href="https://vigolowebstudio.com" target="_blank" rel="noopener">Vigolo Web Studio</a> · <button class="link" id="openAdmin">Panel</button></p>
+</section>
+</main>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18"/><path d="M8 8h3l1 3-1.500 1a6 6 0 0 0 3 3L15 13.500l3 1v3h-2A8 8 0 0 1 8 10z" fill="currentColor" stroke="none"/></svg></a>
+
+<dialog id="admin" class="admin"><form method="dialog"><button class="x" aria-label="Cerrar">✕</button></form><div id="adminBody"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="scene.js" defer></script>
+</body>
+</html>
