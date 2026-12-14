@@ -16,6 +16,8 @@ button{font:inherit;color:inherit}
 .ico,.pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;background:#ffffff12;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);transition:.25s}
 .ico{width:46px}.pill{padding:0 1.2rem;gap:.5rem;font-weight:700;font-size:.92rem}
 .ico:hover,.pill:hover{background:var(--acc);border-color:var(--acc)}
+/* redes y WhatsApp: formas redondeadas de marca, como en las otras webs */
+.ico,.pill,.big,.wa-float{border-radius:99px!important}
 
 /* historia 3D */
 #story{height:650vh;position:relative}
@@ -109,7 +111,7 @@ input:focus-visible{outline:0;border-color:var(--accd);background:#8b5cff14}
 .big:hover{background:var(--acc);border-color:var(--acc);transform:translateY(-6px)}
 .credit{font-size:.82rem;color:#ffffff80;padding-bottom:5rem}
 .credit a,.link{color:var(--acc)}.link{background:none;border:0;cursor:pointer;text-decoration:underline;min-height:44px;padding:0 .3rem}
-.wa-float{position:fixed;right:1rem;bottom:1rem;z-index:55;width:60px;height:60px;background:#25d366;color:#07070b;display:grid;place-items:center;box-shadow:0 12px 30px -8px #25d366aa}
+.wa-float{position:fixed;right:1rem;bottom:1rem;z-index:55;width:60px;height:60px;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px #25d366aa}
 .toast{position:fixed;left:50%;bottom:6rem;translate:-50% 30px;opacity:0;background:var(--ink);color:#fff;padding:.8rem 1.4rem;border:1px solid var(--acc);z-index:90;transition:.4s;pointer-events:none}
 .toast.on{opacity:1;translate:-50% 0}
 
